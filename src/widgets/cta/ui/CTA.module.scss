@@ -1,0 +1,112 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.section {
+  @include section;
+  overflow: hidden;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, $bg-primary, $bg-secondary, $bg-primary);
+}
+
+.bgRadial {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba($orange-900, 0.2), transparent, transparent);
+}
+
+.orb {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  height: 31.25rem;
+  width: 31.25rem;
+  transform: translateX(-50%);
+  border-radius: $radius-full;
+  border: 1px solid rgba($red-600, 0.05);
+  background: linear-gradient(to bottom right, rgba($red-600, 0.1), transparent);
+  backdrop-filter: blur(64px);
+}
+
+.container {
+  position: relative;
+  @include container($max-w-4xl);
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 1.5rem;
+
+  @include lg {
+    font-size: 4.5rem;
+  }
+}
+
+.description {
+  @include container($max-w-2xl);
+  margin-bottom: 3rem;
+  font-size: 1.25rem;
+
+  @include md {
+    font-size: 1.5rem;
+  }
+}
+
+.actions {
+  margin-bottom: 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+
+  @include sm {
+    flex-direction: row;
+  }
+}
+
+.downloadBtn {
+  box-shadow: 0 25px 50px -12px rgba($red-600, 0.3);
+
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 25px 50px -12px rgba($red-600, 0.5);
+  }
+}
+
+.btnContent {
+  @include btn-content;
+}
+
+.btnIcon {
+  height: 1.25rem;
+  width: 1.25rem;
+}
+
+.platforms {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 0.875rem;
+  color: $text-dimmed;
+}
+
+.platform {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: $radius-lg;
+  border: 1px solid $border-subtle;
+  background: $surface-5;
+  padding: 0.5rem 1rem;
+  backdrop-filter: blur(4px);
+}
+
+.platformIcon {
+  height: 1.25rem;
+  width: 1.25rem;
+}

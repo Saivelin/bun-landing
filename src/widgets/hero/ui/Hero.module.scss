@@ -1,0 +1,168 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  overflow: hidden;
+  padding: 0 $section-px;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom right, $bg-primary, $bg-secondary, $bg-primary);
+}
+
+.bgOrange {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at top right, rgba($orange-900, 0.2), transparent, transparent);
+}
+
+.bgRed {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at bottom left,
+    rgba($red-900, 0.1),
+    transparent,
+    transparent
+  );
+}
+
+.orbRed {
+  position: absolute;
+  top: 5rem;
+  right: 5rem;
+  height: 16rem;
+  width: 16rem;
+  border-radius: $radius-full;
+  border: 1px solid rgba($red-600, 0.1);
+  background: linear-gradient(to bottom right, rgba($red-600, 0.2), transparent);
+  backdrop-filter: blur(64px);
+}
+
+.orbOrange {
+  position: absolute;
+  bottom: 5rem;
+  left: 5rem;
+  height: 24rem;
+  width: 24rem;
+  border-radius: $radius-full;
+  border: 1px solid rgba($orange-600, 0.1);
+  background: linear-gradient(to bottom right, rgba($orange-600, 0.2), transparent);
+  backdrop-filter: blur(64px);
+}
+
+.content {
+  position: relative;
+  z-index: 10;
+  @include container($max-w-5xl);
+  text-align: center;
+}
+
+.iconWrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.iconContainer {
+  position: relative;
+  height: 6rem;
+  width: 6rem;
+
+  @include md {
+    height: 8rem;
+    width: 8rem;
+  }
+}
+
+.iconGlow {
+  position: absolute;
+  inset: 0;
+  border-radius: $radius-3xl;
+  background: linear-gradient(to bottom right, rgba($red-600, 0.3), rgba($orange-600, 0.3));
+  filter: blur(16px);
+}
+
+.iconImg {
+  object-fit: contain;
+}
+
+.title {
+  margin-bottom: 1.5rem;
+}
+
+.subtitle {
+  margin-bottom: 1rem;
+}
+
+.description {
+  @include container($max-w-2xl);
+  margin-bottom: 3rem;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+
+  @include sm {
+    flex-direction: row;
+  }
+}
+
+.primaryBtn {
+  &:hover {
+    transform: scale(1.05);
+  }
+}
+
+.btnContent {
+  @include btn-content;
+}
+
+.btnArrow {
+  height: 1.25rem;
+  width: 1.25rem;
+  transition: transform 200ms;
+}
+
+.stats {
+  @include container($max-w-3xl);
+  margin-top: 5rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.stat {
+  position: relative;
+  border-radius: $radius-2xl;
+  border: 1px solid $border-subtle;
+  background: $surface-5;
+  padding: 1.5rem;
+  backdrop-filter: blur(4px);
+  transition: border-color 200ms;
+
+  &:hover {
+    border-color: rgba($red-600, 0.3);
+  }
+}
+
+.statValue {
+  margin-bottom: 0.5rem;
+  font-size: 1.875rem;
+
+  @include md {
+    font-size: 2.25rem;
+  }
+}

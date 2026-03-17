@@ -1,0 +1,111 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.section {
+  @include section;
+}
+
+.container {
+  @include container;
+}
+
+.grid {
+  display: grid;
+  gap: 2rem;
+
+  @include md {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: $radius-2xl;
+  border: 1px solid $border-subtle;
+  background: $surface-5;
+  backdrop-filter: blur(4px);
+  transition: all 300ms;
+
+  &:hover {
+    border-color: rgba($red-600, 0.3);
+  }
+}
+
+.imageWrapper {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.image {
+  object-fit: cover;
+  transition: transform 500ms;
+
+  .card:hover & {
+    transform: scale(1.05);
+  }
+}
+
+.imageOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+}
+
+.cardContent {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 1.5rem;
+}
+
+.cardTitle {
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+}
+
+.videoWrapper {
+  @include container($max-w-4xl);
+  margin-top: 4rem;
+}
+
+.video {
+  position: relative;
+  overflow: hidden;
+  border-radius: $radius-3xl;
+  border: 1px solid $border-subtle;
+  background: linear-gradient(to bottom right, $surface-5, $surface-2);
+  backdrop-filter: blur(4px);
+}
+
+.videoInner {
+  @include flex-center;
+  aspect-ratio: 16 / 9;
+  background: rgba($bg-secondary, 0.5);
+}
+
+.videoContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.playBtn {
+  @include flex-center;
+  display: inline-flex;
+  height: 5rem;
+  width: 5rem;
+  border-radius: $radius-full;
+  background: linear-gradient(to bottom right, $red-600, $red-700);
+}
+
+.playIcon {
+  margin-left: 0.25rem;
+  height: 2.5rem;
+  width: 2.5rem;
+  color: $white;
+}
+

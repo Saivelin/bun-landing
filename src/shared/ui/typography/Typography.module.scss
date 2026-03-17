@@ -1,0 +1,78 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.h1 {
+  font-size: 3.75rem;
+
+  @include md {
+    font-size: 4.5rem;
+  }
+
+  @include lg {
+    font-size: 6rem;
+  }
+}
+
+.h2 {
+  font-size: 3rem;
+
+  @include md {
+    font-size: 3.75rem;
+  }
+}
+
+.h3 {
+  font-size: 1.5rem;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+
+  @include md {
+    font-size: 1.5rem;
+  }
+
+  @include lg {
+    font-size: 1.875rem;
+  }
+}
+
+.body {
+  line-height: 1.625;
+}
+
+.bodyLg {
+  font-size: 1.125rem;
+
+  @include md {
+    font-size: 1.25rem;
+  }
+}
+
+.caption {
+  font-size: 0.875rem;
+}
+
+.white {
+  color: $white;
+}
+
+.secondary {
+  color: $text-secondary;
+}
+
+.muted {
+  color: $text-muted;
+}
+
+.dimmed {
+  color: $text-dimmed;
+}
+
+.gradient {
+  @include gradient-text;
+}
+
+.gradientAccent {
+  @include text-gradient-accent;
+}

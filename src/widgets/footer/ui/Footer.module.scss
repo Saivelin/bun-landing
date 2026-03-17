@@ -1,0 +1,70 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.footer {
+  position: relative;
+  padding: 0 $section-px 4rem;
+}
+
+.inner {
+  @include container($max-w-4xl);
+  border-top: 1px solid $border-subtle;
+  padding-top: 3rem;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+
+  @include md {
+    flex-direction: row;
+  }
+}
+
+.links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.link {
+  color: $text-muted;
+  transition: color 200ms;
+
+  &:hover {
+    color: $white;
+  }
+}
+
+.socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.socialLink {
+  @include flex-center;
+  height: 2.5rem;
+  width: 2.5rem;
+  border-radius: $radius-lg;
+  border: 1px solid $border-subtle;
+  background: $surface-5;
+  backdrop-filter: blur(4px);
+  transition: all 200ms;
+
+  &:hover {
+    border-color: $border-hover;
+    background: $surface-10;
+  }
+}
+
+.socialIcon {
+  height: 1.25rem;
+  width: 1.25rem;
+}
+
+.copyright {
+  margin-top: 3rem;
+  text-align: center;
+}

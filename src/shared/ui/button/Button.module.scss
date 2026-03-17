@@ -1,0 +1,47 @@
+@use 'variables' as *;
+
+.button {
+  transition: all 300ms;
+  color: $white;
+
+  &--primary {
+    background: linear-gradient(to right, $red-600, $red-700);
+    box-shadow: 0 10px 15px -3px rgba($red-600, 0.25);
+
+    &:hover {
+      background: linear-gradient(to right, $red-500, $red-600);
+      box-shadow: 0 10px 15px -3px rgba($red-600, 0.4);
+    }
+  }
+
+  &--secondary {
+    border: 1px solid rgba($orange-500, 0.3);
+    background: rgba($orange-500, 0.05);
+    backdrop-filter: blur(4px);
+
+    &:hover {
+      background: rgba($orange-500, 0.1);
+      border-color: rgba($orange-500, 0.5);
+    }
+  }
+
+  &--ghost {
+    color: $text-secondary;
+
+    &:hover {
+      background: $surface-5;
+      color: $white;
+    }
+  }
+
+  &--default {
+    padding: 1rem 2rem;
+    border-radius: $radius-xl;
+  }
+
+  &--lg {
+    padding: 1.25rem 2.5rem;
+    border-radius: $radius-xl;
+    font-size: 1.125rem;
+  }
+}

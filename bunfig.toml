@@ -1,0 +1,9 @@
+[install]
+backend = "hardlink"
+
+[install.lockfile]
+print = "yarn"
+
+[test]
+preload = ["./test/setup.ts"]
+root = "./src"

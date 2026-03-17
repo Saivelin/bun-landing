@@ -1,0 +1,36 @@
+@use 'variables' as *;
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton {
+  display: inline-block;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.04) 25%,
+    rgba(255, 255, 255, 0.08) 37%,
+    rgba(255, 255, 255, 0.04) 63%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.8s ease-in-out infinite;
+
+  &--text {
+    border-radius: $radius-lg;
+    height: 1em;
+    vertical-align: middle;
+  }
+
+  &--circle {
+    border-radius: $radius-full;
+  }
+
+  &--rect {
+    border-radius: $radius-2xl;
+  }
+}

@@ -1,0 +1,15 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.wrapper {
+  margin-bottom: 5rem;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 1.5rem;
+}
+
+.description {
+  @include container($max-w-2xl);
+}
