@@ -1,6 +1,6 @@
 export const NAV_LINKS = [
-  { href: '#s1', label: '' },
-  { href: '#s2', label: '' },
-  { href: '#s3', label: '' },
-  { href: '#s4', label: '' },
+  { href: '#features', label: 'Функции' },
+  { href: '#for-who', label: 'Кому' },
+  { href: '#screenshots', label: 'Интерфейс' },
+  { href: '#pricing', label: 'Тарифы' },
 ] as const;

@@ -1,29 +1,37 @@
-$bg-primary: #09090b;
-$bg-secondary: #18181b;
+$bg-primary: #0b0908;
+$bg-secondary: #14110f;
+$bg-elevated: #1c1815;
 
-$white: #ffffff;
-$text-secondary: #d1d5db;
-$text-muted: #9ca3af;
-$text-dimmed: #6b7280;
+$white: #fdf8f1;
+$cream: #fff4e6;
+$cream-muted: #e8ddc9;
 
-$red-400: #f87171;
-$red-500: #ef4444;
-$red-600: #dc2626;
-$red-700: #b91c1c;
-$red-900: #7f1d1d;
+$text-secondary: #d6ccbd;
+$text-muted: #958a7a;
+$text-dimmed: #655c50;
+
+$red-400: #f97060;
+$red-500: #ef4a3a;
+$red-600: #dc3520;
+$red-700: #b82815;
+$red-900: #5a1207;
 
 $orange-400: #fb923c;
 $orange-500: #f97316;
 $orange-600: #ea580c;
 $orange-700: #c2410c;
-$orange-900: #7c2d12;
+$orange-900: #6b2a0a;
 
-$border-subtle: rgba(255, 255, 255, 0.1);
-$border-hover: rgba(255, 255, 255, 0.2);
+$ember: #ff5722;
+$torch: #ffb347;
 
-$surface-2: rgba(255, 255, 255, 0.02);
-$surface-5: rgba(255, 255, 255, 0.05);
-$surface-10: rgba(255, 255, 255, 0.1);
+$border-subtle: rgba(253, 248, 241, 0.08);
+$border-hover: rgba(253, 248, 241, 0.18);
+$border-strong: rgba(253, 248, 241, 0.28);
+
+$surface-2: rgba(253, 248, 241, 0.02);
+$surface-5: rgba(253, 248, 241, 0.05);
+$surface-10: rgba(253, 248, 241, 0.1);
 
 $max-w-7xl: 80rem;
 $max-w-6xl: 72rem;
@@ -42,5 +50,9 @@ $radius-2xl: 1rem;
 $radius-3xl: 1.5rem;
 $radius-full: 9999px;
 
-$section-py: 8rem;
+$section-py: 7.5rem;
 $section-px: 1.5rem;
+
+$font-serif: var(--font-serif), 'Instrument Serif', 'Cormorant Garamond', Georgia, serif;
+$font-sans: var(--font-sans), system-ui, -apple-system, sans-serif;
+$font-mono: var(--font-mono), 'JetBrains Mono', 'SF Mono', Menlo, monospace;
